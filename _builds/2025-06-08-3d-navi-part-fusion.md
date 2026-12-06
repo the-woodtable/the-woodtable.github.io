@@ -2,31 +2,31 @@
 title: "[Fusion360] Component Replication for Navigation Robot"
 excerpt: ""
 header:
-  image: /assets/images/3d_design/navigation_robot_part_repair/fusion.png
+  image: /assets/images/builds/navigation_robot_part_repair/fusion.png
 date: 2025-06-08 00:00:00 +0800
 layout: single
-collection: 3d_design
+collection: builds
 tags:
   - Fusion360
 gallery:
-  - url: /assets/images/3d_design/navigation_robot_part_repair/fusion.png
-    image_path: /assets/images/3d_design/navigation_robot_part_repair/fusion.png
+  - url: /assets/images/builds/navigation_robot_part_repair/fusion.png
+    image_path: /assets/images/builds/navigation_robot_part_repair/fusion.png
     alt: "Part comparison"
-  - url: /assets/images/3d_design/navigation_robot_part_repair/comparison.png
-    image_path: /assets/images/3d_design/navigation_robot_part_repair/comparison.png
+  - url: /assets/images/builds/navigation_robot_part_repair/comparison.png
+    image_path: /assets/images/builds/navigation_robot_part_repair/comparison.png
     alt: "Part comparison 2"
-  - url: /assets/images/3d_design/navigation_robot_part_repair/assembled.png
-    image_path: /assets/images/3d_design/navigation_robot_part_repair/assembled.png
+  - url: /assets/images/builds/navigation_robot_part_repair/assembled.png
+    image_path: /assets/images/builds/navigation_robot_part_repair/assembled.png
     alt: "Part assembled with pre-existing components"
 
 
 
 gallery2:
-  - url: /assets/images/3d_design/navigation_robot_part_repair/assembly1.jpg
-    image_path: /assets/images/3d_design/navigation_robot_part_repair/assembly1.jpg
+  - url: /assets/images/builds/navigation_robot_part_repair/assembly1.jpg
+    image_path: /assets/images/builds/navigation_robot_part_repair/assembly1.jpg
     alt: "How the part fits onto the robot"
-  - url: /assets/images/3d_design/navigation_robot_part_repair/assembly2.jpg
-    image_path: /assets/images/3d_design/navigation_robot_part_repair/assembly2.jpg
+  - url: /assets/images/builds/navigation_robot_part_repair/assembly2.jpg
+    image_path: /assets/images/builds/navigation_robot_part_repair/assembly2.jpg
     alt: "fitted onto robot"
 
 driveId: 1aGCijwqnB9G5P0dRsY0RT-OlfZ_iZDvI/preview

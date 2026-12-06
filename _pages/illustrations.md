@@ -1,8 +1,8 @@
 ---
-title: "Visual Art"
+title: "Illustrations"
 layout: collection
-collection: visual_art
-permalink: /visual_art/
+collection: illustrations
+permalink: /illustrations/
 entries_layout: grid
 ---
 I draw, paint, and animate.

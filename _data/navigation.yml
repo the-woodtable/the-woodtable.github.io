@@ -1,15 +1,7 @@
 main:
-  - title: "Posts"
-    url: /posts/
   - title: "Builds"
     url: /builds/
-  - title: "Visual Art"
-    url: /visual_art/
-  - title: "3D Design"
-    url: /3d_design/
-  - title: "Programming"
-    url: /programming
-  - title: "Video Editing"
-    url: /video_editing/
+  - title: "Illustrations"
+    url: /illustrations/
   - title: "About"
     url: /about/
