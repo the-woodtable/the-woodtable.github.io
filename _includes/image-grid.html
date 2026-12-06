@@ -1,0 +1,20 @@
+{% assign entries = site[include.collection] | where_exp: "post", "post.hidden != true" | sort: "date" | reverse %}
+
+<div class="image-grid">
+  {% for post in entries %}
+    {% if post.header.teaser %}
+      {% assign tile_image = post.header.teaser %}
+    {% elsif post.gallery and post.gallery.size > 0 %}
+      {% assign tile_image = post.gallery[0].image_path %}
+    {% else %}
+      {% assign tile_image = nil %}
+    {% endif %}
+
+    <a class="image-grid__tile{% unless tile_image %} image-grid__tile--no-image{% endunless %}" href="{{ post.url | relative_url }}">
+      {% if tile_image %}
+        <img src="{{ tile_image | uri_escape | relative_url }}" alt="" loading="lazy">
+      {% endif %}
+      <span class="image-grid__title">{{ post.title | markdownify | strip_html | strip }}</span>
+    </a>
+  {% endfor %}
+</div>

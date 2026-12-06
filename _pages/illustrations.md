@@ -1,8 +1,9 @@
 ---
 title: "Illustrations"
-layout: collection
-collection: illustrations
+layout: single
 permalink: /illustrations/
-entries_layout: grid
+classes: wide
 ---
 I draw, paint, and animate.
+
+{% include image-grid.html collection="illustrations" %}

@@ -1,10 +1,10 @@
 ---
 title: "Builds"
-layout: collection
-collection: builds
+layout: single
 permalink: /builds/
-entries_layout: grid
 classes: wide
 ---
 
-Some of my CAD & 3D Modelling projects.
+Take a look at my enginnering projects:
+
+{% include image-grid.html collection="builds" %}
