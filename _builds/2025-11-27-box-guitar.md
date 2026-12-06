@@ -1,5 +1,6 @@
 ---
 title: "Box Guitar"
+featured: true
 excerpt: ""
 date: 2025-11-27 00:00:00 +0800
 collection: builds

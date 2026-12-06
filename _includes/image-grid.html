@@ -1,7 +1,14 @@
 {% assign entries = site[include.collection] | where_exp: "post", "post.hidden != true" | sort: "date" | reverse %}
+{% if include.featured %}
+  {% assign featured_entries = entries | where: "featured", true %}
+  {% if featured_entries.size > 0 %}
+    {% assign entries = featured_entries %}
+  {% endif %}
+{% endif %}
+{% assign grid_limit = include.limit | default: entries.size %}
 
 <div class="image-grid">
-  {% for post in entries %}
+  {% for post in entries limit: grid_limit %}
     {% if post.header.teaser %}
       {% assign tile_image = post.header.teaser %}
     {% elsif post.gallery and post.gallery.size > 0 %}

@@ -1,5 +1,6 @@
 ---
 title: "Component Replication for Navigation Robot"
+featured: true
 excerpt: ""
 date: 2025-06-08 00:00:00 +0800
 layout: single
