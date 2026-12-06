@@ -2,7 +2,7 @@
 title: "[Fusion360] Component Replication for Navigation Robot"
 excerpt: ""
 header:
-  image: /assets/images/builds/navigation_robot_part_repair/fusion.png
+  teaser: /assets/images/builds/navigation_robot_part_repair/fusion.png
 date: 2025-06-08 00:00:00 +0800
 layout: single
 collection: builds
