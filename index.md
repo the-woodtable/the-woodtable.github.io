@@ -6,7 +6,7 @@ classes:
   - home
 ---
 
-Hi, I'm Jenny. I like to make things.
+Hi, I'm Jenny.<br>I like to make things.
 {: .home__intro}
 
 ## [Builds](/builds/)
