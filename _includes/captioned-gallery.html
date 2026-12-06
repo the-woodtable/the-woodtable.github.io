@@ -1,0 +1,18 @@
+{% if include.id %}
+  {% assign gallery = page[include.id] %}
+{% else %}
+  {% assign gallery = page.gallery %}
+{% endif %}
+
+<div class="captioned-gallery">
+  {% for img in gallery %}
+    <figure>
+      <a href="{{ img.url | default: img.image_path | relative_url }}">
+        <img src="{{ img.image_path | relative_url }}" alt="{{ img.alt | escape_once }}">
+      </a>
+      {% if img.caption %}
+        <figcaption>{{ img.caption | markdownify | remove: "<p>" | remove: "</p>" }}</figcaption>
+      {% endif %}
+    </figure>
+  {% endfor %}
+</div>
