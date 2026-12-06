@@ -41,9 +41,12 @@ aryan_wip:
   - url: /assets/images/builds/box_guitar/aryan wip1.jpg
     image_path: /assets/images/builds/box_guitar/aryan wip1.jpg
     alt: "Aryan's guitar in progress 1"
+  - url: /assets/images/builds/box_guitar/aryan wip2.jpg
+    image_path: /assets/images/builds/box_guitar/aryan wip2.jpg
+    alt: "Aryan's guitar in progress 2"
 ---
 
-{% include gallery caption="" %}
+{% include gallery layout="justified" caption="" %}
 
 Write about the box guitar here.
 
@@ -51,8 +54,8 @@ Write about the box guitar here.
 
 ## Process
 
-{% include gallery id="wip" caption="" %}
+{% include gallery id="wip" layout="justified" caption="" %}
 
 Write about the build process here.
 
-{% include gallery id="aryan_wip" caption="" %}
+{% include gallery id="aryan_wip" layout="justified" caption="" %}

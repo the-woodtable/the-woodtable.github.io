@@ -1,0 +1,21 @@
+<!-- start custom footer snippets -->
+
+<!-- Justified galleries: tell the CSS each image's aspect ratio so images in a row share one height -->
+<script>
+  (function () {
+    function setRatio(img) {
+      if (!img.naturalWidth || !img.naturalHeight) return;
+      var item = img.parentElement.tagName === "A" ? img.parentElement : img;
+      item.style.setProperty("--r", img.naturalWidth / img.naturalHeight);
+    }
+    document.querySelectorAll("figure.justified img").forEach(function (img) {
+      if (img.complete) {
+        setRatio(img);
+      } else {
+        img.addEventListener("load", function () { setRatio(img); });
+      }
+    });
+  })();
+</script>
+
+<!-- end custom footer snippets -->

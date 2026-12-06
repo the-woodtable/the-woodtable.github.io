@@ -147,3 +147,39 @@ search: false
     font-size: clamp(1.6rem, 3.5vw, 2.5rem);
   }
 }
+
+/* Justified gallery: images in a row share the same height, rows fill the width.
+   Use by adding layout="justified" to a gallery include. Each image's aspect ratio (--r)
+   is set by the script in _includes/footer/custom.html. */
+figure.justified {
+  --row-height: 250px;
+  justify-content: flex-start;
+  gap: 0.5em;
+
+  @media (max-width: 600px) {
+    --row-height: 150px;
+  }
+
+  > a,
+  > img {
+    flex: var(--r, 1) 1 calc(var(--r, 1) * var(--row-height));
+    min-width: 0;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0;
+  }
+
+  /* Keep the last row from stretching a lone image to full width */
+  &::after {
+    content: "";
+    flex-grow: 999;
+  }
+
+  figcaption {
+    flex-basis: 100%;
+  }
+}
