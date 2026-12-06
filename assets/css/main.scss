@@ -152,13 +152,9 @@ search: false
    Use by adding layout="justified" to a gallery include. Each image's aspect ratio (--r)
    is set by the script in _includes/footer/custom.html. */
 figure.justified {
-  --row-height: 250px;
+  --row-height: clamp(120px, 15vw, 200px);
   justify-content: flex-start;
   gap: 0.5em;
-
-  @media (max-width: 600px) {
-    --row-height: 150px;
-  }
 
   > a,
   > img {
@@ -177,9 +173,16 @@ figure.justified {
   &::after {
     content: "";
     flex-grow: 999;
+    order: 1;
   }
 
+  /* Caption goes after the spacer above so it can't push the spacer onto its own row */
   figcaption {
     flex-basis: 100%;
+    order: 2;
+
+    &:empty {
+      display: none;
+    }
   }
 }
