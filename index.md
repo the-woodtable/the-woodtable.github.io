@@ -1,10 +1,13 @@
 ---
 layout: single
 author_profile: false
-classes: wide
+classes:
+  - wide
+  - home
 ---
 
 Hi, I'm Jenny. I like to make things.
+{: .home__intro}
 
 ## [Builds](/builds/)
 

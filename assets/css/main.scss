@@ -121,3 +121,29 @@ search: false
     background: none;
   }
 }
+
+/* Homepage (index.md, classes: home) */
+.home {
+  /* Drop the empty sidebar column so content lines up with the site title */
+  .sidebar {
+    display: none;
+  }
+
+  .page {
+    float: none;
+    width: 100%;
+    padding-inline-end: 0;
+  }
+
+  .home__intro {
+    margin: 0.5em 0 0.75em;
+    font-size: clamp(2.25rem, 6vw, 4.5rem);
+    font-weight: bold;
+    line-height: 1.1;
+  }
+
+  .page__content h2 {
+    margin-top: 1.5em;
+    font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+  }
+}
