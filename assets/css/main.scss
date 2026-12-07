@@ -150,9 +150,15 @@ search: false
 
 /* Justified gallery: images in a row share the same height, rows fill the width.
    Use by adding layout="justified" to a gallery include. Each image's aspect ratio (--r)
-   is set by the script in _includes/footer/custom.html. */
+   is set by the script in _includes/footer/custom.html.
+   Make a gallery's rows taller by adding class="tall" to its include (1.6x the normal height). */
 figure.justified {
-  --row-height: clamp(120px, 15vw, 200px);
+  --row-scale: 1;
+  --row-height: calc(var(--row-scale) * clamp(120px, 15vw, 200px));
+
+  &.tall {
+    --row-scale: 1.6;
+  }
   justify-content: flex-start;
   gap: 0.5em;
 

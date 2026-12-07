@@ -1,5 +1,5 @@
 ---
-title: "Box Guitar"
+title: "Handmade Box Guitar"
 featured: true
 excerpt: ""
 date: 2025-11-27 00:00:00 +0800
@@ -15,6 +15,9 @@ gallery:
     alt: "Close-up of the box guitar"
 
 wip:
+  - url: /assets/images/builds/box_guitar/wine crate shop.jpg
+    image_path: /assets/images/builds/box_guitar/wine crate shop.jpg
+    alt: "Wine crate"
   - url: /assets/images/builds/box_guitar/wip0.png
     image_path: /assets/images/builds/box_guitar/wip0.png
     alt: "Work in progress 0"
@@ -24,9 +27,6 @@ wip:
   - url: /assets/images/builds/box_guitar/wip2.jpg
     image_path: /assets/images/builds/box_guitar/wip2.jpg
     alt: "Work in progress 2"
-  - url: /assets/images/builds/box_guitar/wip3.jpg
-    image_path: /assets/images/builds/box_guitar/wip3.jpg
-    alt: "Work in progress 3"
   - url: /assets/images/builds/box_guitar/wip4.jpg
     image_path: /assets/images/builds/box_guitar/wip4.jpg
     alt: "Work in progress 4"
@@ -46,7 +46,7 @@ aryan_wip:
     alt: "Aryan's guitar in progress 2"
 ---
 
-{% include gallery layout="justified" caption="" %}
+{% include gallery layout="justified" class="tall" caption="" %}
 
 Write about the box guitar here.
 
