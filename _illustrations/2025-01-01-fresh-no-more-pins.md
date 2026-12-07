@@ -1,0 +1,44 @@
+---
+title: "Fresh No More Pins"
+excerpt: ""
+date: 2025-01-01 00:00:00 +0800
+collection: illustrations
+header:
+  teaser: "/assets/images/illustrations/freshnomore_pins/1Cover.png"
+tags:
+  - Merch Design
+  - Illustration
+gallery1:
+  - url: "/assets/images/illustrations/freshnomore_pins/2.1pins.jpg"
+    image_path: "/assets/images/illustrations/freshnomore_pins/2.1pins.jpg"
+    alt: "Pins"
+  - url: "/assets/images/illustrations/freshnomore_pins/2.2pins.jpg"
+    image_path: "/assets/images/illustrations/freshnomore_pins/2.2pins.jpg"
+    alt: "Pins"
+gallery2:
+  - url: "/assets/images/illustrations/freshnomore_pins/3.1.jpg"
+    image_path: "/assets/images/illustrations/freshnomore_pins/3.1.jpg"
+    alt: "Image"
+  - url: "/assets/images/illustrations/freshnomore_pins/3.2.jpg"
+    image_path: "/assets/images/illustrations/freshnomore_pins/3.2.jpg"
+    alt: "Image"
+  - url: "/assets/images/illustrations/freshnomore_pins/3.3.jpg"
+    image_path: "/assets/images/illustrations/freshnomore_pins/3.3.jpg"
+    alt: "Image"
+  - url: "/assets/images/illustrations/freshnomore_pins/3.4.jpg"
+    image_path: "/assets/images/illustrations/freshnomore_pins/3.4.jpg"
+    alt: "Image"
+  - url: "/assets/images/illustrations/freshnomore_pins/3.5.jpg"
+    image_path: "/assets/images/illustrations/freshnomore_pins/3.5.jpg"
+    alt: "Image"
+---
+
+{% include figure image_path="/assets/images/illustrations/freshnomore_pins/1Cover.png" alt="Cover" caption="" %}
+
+Write about the pins here.
+
+{% include gallery id="gallery1" layout="justified" caption="" %}
+
+{% include gallery id="gallery2" layout="justified" caption="" %}
+
+{% include figure image_path="/assets/images/illustrations/freshnomore_pins/4 togehter.jpg" alt="Togehter" caption="" %}

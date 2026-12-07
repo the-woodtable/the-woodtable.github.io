@@ -192,3 +192,18 @@ figure.justified {
     }
   }
 }
+
+/* Row of short clips (_includes/video-gallery.html) */
+.video-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.5em;
+  margin-bottom: 1em;
+
+  video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+  }
+}

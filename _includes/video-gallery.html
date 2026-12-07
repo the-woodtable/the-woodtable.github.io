@@ -1,0 +1,12 @@
+{% comment %}
+  Short looping clips side by side. List the video paths in the post's front matter, e.g.
+    videos:
+      - /assets/videos/builds/tail/initial test.mp4
+  then: {% include video-gallery.html id="videos" %}
+{% endcomment %}
+{% assign clips = page[include.id] | default: page.videos %}
+<div class="video-gallery">
+  {% for clip in clips %}
+    <video src="{{ clip | uri_escape | relative_url }}" autoplay muted loop playsinline controls preload="metadata"></video>
+  {% endfor %}
+</div>

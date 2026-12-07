@@ -4,6 +4,6 @@ layout: single
 permalink: /illustrations/
 classes: wide
 ---
-I draw, paint, and animate.
+I draw and paint.
 
 {% include image-grid.html collection="illustrations" %}

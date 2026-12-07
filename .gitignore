@@ -2,3 +2,5 @@ _site
 .sass-cache
 .jekyll-metadata
 Gemfile.lock
+# Original, uncropped photos and videos (kept locally, not published)
+raw/

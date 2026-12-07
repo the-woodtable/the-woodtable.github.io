@@ -37,7 +37,9 @@ gallery:
 
 Eight sticker designs as merchandise for a SUTD Bands concert themed after an **incoming astroid** in **80s comic strip style**.
 
-add big image of actual merch
+{% include figure image_path="/assets/images/illustrations/rockafall/rockafall_stickers.jpg" alt="The printed Rockafall stickers" caption="" %}
+
+{% include figure image_path="/assets/images/illustrations/rockafall/rockafall_stuck.jpg" alt="A Rockafall sticker stuck on" caption="" %}
 
 {% include gallery caption="" %}
 

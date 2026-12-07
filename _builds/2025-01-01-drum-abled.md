@@ -1,0 +1,18 @@
+---
+title: "Drum-Abled"
+excerpt: ""
+date: 2025-01-01 00:00:00 +0800
+collection: builds
+header:
+  teaser: "/assets/images/builds/DrumAble/1Cover photo.jpg"
+tags:
+  - Assistive Tech
+---
+
+{% include figure image_path="/assets/images/builds/DrumAble/1Cover photo.jpg" alt="Cover photo" caption="" %}
+
+Write about the project here.
+
+{% include figure image_path="/assets/images/builds/DrumAble/2Poster.png" alt="Poster" caption="" %}
+
+{% include figure image_path="/assets/images/builds/DrumAble/3Group photo.jpg" alt="Group photo" caption="" %}

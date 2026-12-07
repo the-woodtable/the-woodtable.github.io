@@ -58,4 +58,4 @@ Write about the box guitar here.
 
 Write about the build process here.
 
-{% include gallery id="aryan_wip" layout="justified" caption="" %}
+{% include gallery id="aryan_wip" layout="justified" class="tall" caption="" %}
