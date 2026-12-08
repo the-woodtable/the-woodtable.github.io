@@ -13,6 +13,8 @@ tags:
 
 Write about the project here.
 
+{% include video id="7lq_lGyDcos" provider="youtube" %}
+
 {% include figure image_path="/assets/images/builds/DrumAble/2Poster.png" alt="Poster" caption="" %}
 
 {% include figure image_path="/assets/images/builds/DrumAble/3Group photo.jpg" alt="Group photo" caption="" %}

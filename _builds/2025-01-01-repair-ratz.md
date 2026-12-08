@@ -13,6 +13,8 @@ tags:
 
 Write about the project here.
 
+{% include video id="IQ8bpN_gJ8A" provider="youtube" %}
+
 {% include figure image_path="/assets/images/builds/30/2subsystem.png" alt="Subsystem" caption="" %}
 
 {% include figure image_path="/assets/images/builds/30/3 30.007 Poster.png" alt="Poster" caption="" %}

@@ -50,6 +50,8 @@ aryan_wip:
 
 Write about the box guitar here.
 
+{% include video id="YSl6DpaQiOI?start=238" provider="youtube" %}
+
 {% include figure image_path="/assets/images/builds/box_guitar/both guitars.jpg" alt="Both guitars side by side" caption="" %}
 
 ## Process

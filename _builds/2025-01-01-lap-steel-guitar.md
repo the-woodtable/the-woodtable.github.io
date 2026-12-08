@@ -27,6 +27,8 @@ gallery2:
 
 Write about the lap steel here.
 
+{% include video id="WyaiWWdYTjM" provider="youtube" %}
+
 {% include gallery id="gallery1" layout="justified" caption="" %}
 
 {% include gallery id="gallery2" layout="justified" caption="" %}

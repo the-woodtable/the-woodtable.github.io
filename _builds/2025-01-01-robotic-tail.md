@@ -4,7 +4,7 @@ excerpt: ""
 date: 2025-01-01 00:00:00 +0800
 collection: builds
 header:
-  teaser: "/assets/images/builds/tail/CAD isometric.png"
+  teaser: "/assets/images/builds/tail/tail cover.png"
 tags:
   - Robotics
 videos:
@@ -14,9 +14,13 @@ videos:
   - "/assets/videos/builds/tail/video6104918926020322732.mp4"
 ---
 
+{% include figure image_path="/assets/images/builds/tail/tail cover.png" alt="Robotic tail" caption="" %}
+
 {% include figure image_path="/assets/images/builds/tail/CAD isometric.png" alt="CAD isometric" caption="" %}
 
 Write about the project here.
+
+{% include video id="mG4EjtAGX78" provider="youtube" %}
 
 {% include figure image_path="/assets/images/builds/tail/CAD side.png" alt="CAD side" caption="" %}
 

@@ -4,9 +4,16 @@ excerpt: ""
 date: 2025-01-01 00:00:00 +0800
 collection: builds
 header:
-  teaser: "/assets/images/builds/ccc_treasure_hunt/chicken pot.png"
+  teaser: "/assets/images/builds/ccc_treasure_hunt/Cover.jpg"
 tags:
   - 3D Modelling
+actual:
+  - url: "/assets/images/builds/ccc_treasure_hunt/1.1actual1.jpg"
+    image_path: "/assets/images/builds/ccc_treasure_hunt/1.1actual1.jpg"
+    alt: "Finished horse keychain"
+  - url: "/assets/images/builds/ccc_treasure_hunt/1.2actual2.jpg"
+    image_path: "/assets/images/builds/ccc_treasure_hunt/1.2actual2.jpg"
+    alt: "Finished printed pieces"
 gallery1:
   - url: "/assets/images/builds/ccc_treasure_hunt/chicken pot.png"
     image_path: "/assets/images/builds/ccc_treasure_hunt/chicken pot.png"
@@ -44,7 +51,11 @@ gallery5:
     alt: "Horse blend"
 ---
 
+{% include figure image_path="/assets/images/builds/ccc_treasure_hunt/Cover.jpg" alt="Finished rooster keychain" caption="" %}
+
 Write about the project here. Each pair: the original artefact and my model.
+
+{% include gallery id="actual" layout="justified" caption="" %}
 
 {% include gallery id="gallery1" layout="justified" caption="" %}
 
