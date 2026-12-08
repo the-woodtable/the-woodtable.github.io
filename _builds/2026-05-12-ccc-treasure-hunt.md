@@ -1,7 +1,7 @@
 ---
-title: "CCC Treasure Hunt"
+title: "Chinese Artifacts Modeling for Treasure Hunt Event"
 excerpt: ""
-date: 2025-01-01 00:00:00 +0800
+date: 2026-05-12 00:00:00 +0800
 collection: builds
 header:
   teaser: "/assets/images/builds/ccc_treasure_hunt/Cover.jpg"

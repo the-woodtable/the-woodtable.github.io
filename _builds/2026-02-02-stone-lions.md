@@ -1,7 +1,7 @@
 ---
-title: "Stone Lions"
+title: "Stone Lion Inspired Blender Sculpt"
 excerpt: ""
-date: 2025-01-01 00:00:00 +0800
+date: 2026-02-02 00:00:00 +0800
 collection: builds
 header:
   teaser: "/assets/images/builds/stone_lions/1coversheep.jpg"

@@ -1,7 +1,7 @@
 ---
-title: "AF Character Design"
+title: "Arts Fiesta Student Clubs Character Design"
 excerpt: ""
-date: 2025-01-01 00:00:00 +0800
+date: 2026-06-29 00:00:00 +0800
 collection: illustrations
 header:
   teaser: "/assets/images/illustrations/af character design/1character design.jpg"

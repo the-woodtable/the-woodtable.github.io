@@ -1,7 +1,7 @@
 ---
-title: "Repair Ratz"
+title: "Repair Ratz: Robot Fix Pipe"
 excerpt: ""
-date: 2025-01-01 00:00:00 +0800
+date: 2026-08-21 00:00:00 +0800
 collection: builds
 header:
   teaser: "/assets/images/builds/30/1Cover photo.jpg"

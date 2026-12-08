@@ -1,7 +1,7 @@
 ---
-title: "Robotic Hand"
+title: "Animatronic Hand"
 excerpt: ""
-date: 2025-01-01 00:00:00 +0800
+date: 2026-10-12 00:00:00 +0800
 collection: builds
 header:
   teaser: "/assets/images/builds/hand/hand cover image.jpg"

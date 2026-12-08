@@ -1,7 +1,7 @@
 ---
-title: "CCC Poster"
+title: "Mid Autumn Festival Illustration"
 excerpt: ""
-date: 2025-01-01 00:00:00 +0800
+date: 2025-08-31 00:00:00 +0800
 collection: illustrations
 header:
   teaser: "/assets/images/illustrations/cccposter.jpg"
