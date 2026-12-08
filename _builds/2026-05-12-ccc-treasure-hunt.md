@@ -1,5 +1,5 @@
 ---
-title: "Chinese Artifacts Modeling for Treasure Hunt Event"
+title: "Chinese Artifacts Modelling for Treasure Hunt Event"
 excerpt: ""
 date: 2026-05-12 00:00:00 +0800
 collection: builds
@@ -8,6 +8,9 @@ header:
 tags:
   - 3D Modelling
 actual:
+  - url: "/assets/images/builds/ccc_treasure_hunt/Cover.jpg"
+    image_path: "/assets/images/builds/ccc_treasure_hunt/Cover.jpg"
+    alt: "Finished chicken keychain"
   - url: "/assets/images/builds/ccc_treasure_hunt/1.1actual1.jpg"
     image_path: "/assets/images/builds/ccc_treasure_hunt/1.1actual1.jpg"
     alt: "Finished horse keychain"
@@ -51,18 +54,18 @@ gallery5:
     alt: "Horse blend"
 ---
 
-{% include figure image_path="/assets/images/builds/ccc_treasure_hunt/Cover.jpg" alt="Finished rooster keychain" caption="" %}
 
-Write about the project here. Each pair: the original artefact and my model.
 
-{% include gallery id="actual" layout="justified" caption="" %}
+{% include gallery id="actual" layout="justified" class = "tall" caption="" %}
 
-{% include gallery id="gallery1" layout="justified" caption="" %}
+I bought some weird 3D printing filaments, and the Chinese Culture Club I am a part of needed some events. So I ran a treasure hunt! Every week, I'd model a silly-looking Chinese artifact, then post it with fun facts about the artifact's background and where I'd hidden this week's little guy. Finders keepers.
 
-{% include gallery id="gallery2" layout="justified" caption="" %}
+{% include gallery id="gallery1" layout="justified" class = "tall" caption="" %}
 
-{% include gallery id="gallery3" layout="justified" caption="" %}
+{% include gallery id="gallery2" layout="justified" class = "tall" caption="" %}
 
-{% include gallery id="gallery4" layout="justified" caption="" %}
+{% include gallery id="gallery3" layout="justified" class = "tall" caption="" %}
 
-{% include gallery id="gallery5" layout="justified" caption="" %}
+{% include gallery id="gallery4" layout="justified" class = "tall" caption="" %}
+
+{% include gallery id="gallery5" layout="justified" class = "tall" caption="" %}

@@ -25,10 +25,14 @@ gallery2:
 
 {% include figure image_path="/assets/images/builds/lapsteel/1cover.jpg" alt="Cover" caption="" %}
 
-Write about the lap steel here.
+After I made my [box guitar]({{ "/builds/2025-11-27-box-guitar/" | relative_url }}) and Aryan made his Telecaster guitar, we... made yet another guitar.
 
 {% include video id="WyaiWWdYTjM" provider="youtube" %}
 
-{% include gallery id="gallery1" layout="justified" caption="" %}
+To save us some headache, this guitar was primarily CNC-ed. We also got SUTD FabLab to sponsor us to do it, so the wood is extra good and nice looking!
 
-{% include gallery id="gallery2" layout="justified" caption="" %}
+{% include gallery id="gallery1" layout="justified" class="tall" caption="" %}
+
+Not only is this guitar a weird slide guitar, the pickups and electronics also slide out of the guitar, so in theory you can change and customise it to the sound you want (in reality, we only made one pickup panel).
+
+{% include gallery id="gallery2" layout="justified" class="tall" caption="" %}

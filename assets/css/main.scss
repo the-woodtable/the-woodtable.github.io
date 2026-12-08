@@ -225,3 +225,36 @@ figure.tall-single {
     margin-right: auto;
   }
 }
+
+/* Figures given a width (e.g. width="60%", see _includes/figure): centred, and the width you
+   chose replaces the automatic height cap above. */
+figure.sized {
+  justify-content: center;
+
+  img {
+    display: block;
+    height: auto;
+    max-height: none;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/* Captions under shrunk/centred images: own line, centred */
+figure.sized,
+figure.tall-single {
+  figcaption {
+    flex-basis: 100%;
+    text-align: center;
+  }
+}
+
+/* 404 page braille cookie: keep each line on its own row */
+pre.cookie {
+  line-height: 1.15;
+  font-size: 1rem;
+  background: none;
+  border: 0;
+  padding: 0;
+  overflow-x: auto;
+}

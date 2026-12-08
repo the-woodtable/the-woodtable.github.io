@@ -6,7 +6,7 @@ collection: builds
 header:
   teaser: "/assets/images/builds/hand/hand cover image.jpg"
 tags:
-  - Robotics
+  - Animatronics
 videos:
   - "/assets/videos/builds/hand/video6104918926020322736 (1).mp4"
   - "/assets/videos/builds/hand/video6104918926020322737.mp4"
@@ -16,7 +16,7 @@ videos:
 
 {% include figure image_path="/assets/images/builds/hand/hand cover image.jpg" alt="Robotic hand" caption="" %}
 
-Write about the project here.
+I definitely got some "Hands On" experience during my internship.
 
 {% include figure image_path="/assets/images/builds/hand/Screenshot_1.png" alt="Screenshot 1" caption="" %}
 

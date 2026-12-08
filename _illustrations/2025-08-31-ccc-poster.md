@@ -9,6 +9,6 @@ tags:
   - Illustration
 ---
 
-{% include figure image_path="/assets/images/illustrations/cccposter.jpg" alt="Cccposter" caption="" %}
+{% include figure image_path="/assets/images/illustrations/cccposter.jpg" alt="Mid-Autumn Festival poster" caption="" %}
 
-Write about the poster here.
+Drew a poster for 2025's Mid-Autumn Festival.

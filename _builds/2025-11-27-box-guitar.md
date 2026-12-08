@@ -1,5 +1,5 @@
 ---
-title: "Handmade Box Guitar"
+title: "Hey, What If We Built a Guitar?"
 featured: true
 excerpt: ""
 date: 2025-11-27 00:00:00 +0800
@@ -48,16 +48,18 @@ aryan_wip:
 
 {% include gallery layout="justified" class="tall" caption="" %}
 
-Write about the box guitar here.
-
-{% include video id="YSl6DpaQiOI?start=238" provider="youtube" %}
+This project is in collaboration with [Aryan Mahesh](https://www.instagram.com/aryan_m05/), who one day said "Hey, what if we build a guitar?"
 
 {% include figure image_path="/assets/images/builds/box_guitar/both guitars.jpg" alt="Both guitars side by side" caption="" %}
 
-## Process
+Here's a performance where we used our guitars:
+
+{% include video id="YSl6DpaQiOI?start=238" provider="youtube" %}
+
+And so we started from scratch, machined guitar bodies from cheap wood, built the guitar necks, hand-laid every single fret, pulled every single fret out to re-lay them, soldered the electronics, etc.
 
 {% include gallery id="wip" layout="justified" caption="" %}
 
-Write about the build process here.
+I built a semi-hollow guitar that could work as both acoustic and electric, while Aryan's uses a standard Telecaster shape, but with a fun pickguard and pickups.
 
 {% include gallery id="aryan_wip" layout="justified" class="tall" caption="" %}

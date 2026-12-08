@@ -11,6 +11,6 @@ tags:
 
 {% include figure image_path="/assets/images/illustrations/af character design/1character design.jpg" alt="Character design" caption="" %}
 
-Write about the design here.
+Arts Fiesta is a student-organised SUTD event where arts clubs come together! I designed some personified or anthropomorphised characters to represent each club. Not all are my designs; some are by Aryan Mahesh and Daniel Lim.
 
 {% include figure image_path="/assets/images/illustrations/af character design/2poster.jpg" alt="Poster" caption="" %}

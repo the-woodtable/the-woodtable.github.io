@@ -39,7 +39,7 @@ driveId: 1aGCijwqnB9G5P0dRsY0RT-OlfZ_iZDvI/preview
 
 {% include captioned-gallery.html %}
 
-My friend borrowed a navigation robot from a professor, but the 3D print that held together its charging component had worn out. Through measuring the original component, I one to one replicated the component, and printed it out to repair the robot before she returned it. I was paid in cookies.
+My friend borrowed a navigation robot from a professor, but the 3D print that held together its charging component had worn out. Through measuring the original component, I replicated it one-to-one and printed it out to repair the robot before she returned it. I was paid in cookies.
 
 {% include gallery id="gallery2" caption="" %}
 {% include googleDrivePlayer.html id=page.driveId %}

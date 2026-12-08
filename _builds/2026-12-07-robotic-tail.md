@@ -16,7 +16,7 @@ videos:
 
 {% include figure image_path="/assets/images/builds/tail/tail cover.png" alt="Robotic tail" caption="" %}
 
-{% include figure image_path="/assets/images/builds/tail/CAD isometric.png" alt="CAD isometric" caption="" %}
+{% include figure image_path="/assets/images/builds/tail/CAD isometric.png" alt="CAD isometric" caption="" width="60%" %}
 
 Write about the project here.
 

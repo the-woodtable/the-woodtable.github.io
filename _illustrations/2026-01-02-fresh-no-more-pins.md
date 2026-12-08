@@ -35,10 +35,10 @@ gallery2:
 
 {% include figure image_path="/assets/images/illustrations/freshnomore_pins/1Cover.png" alt="Cover" caption="" %}
 
-Write about the pins here.
+Enamel pin design for my cohort, for the event celebrating us each going into different majors.
 
 {% include gallery id="gallery1" layout="justified" caption="" %}
 
 {% include gallery id="gallery2" layout="justified" caption="" %}
 
-{% include figure image_path="/assets/images/illustrations/freshnomore_pins/4 togehter.jpg" alt="Togehter" caption="" %}
+{% include figure image_path="/assets/images/illustrations/freshnomore_pins/4 togehter.jpg" alt="Together" caption="" %}

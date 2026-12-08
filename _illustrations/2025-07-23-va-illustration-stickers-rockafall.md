@@ -29,13 +29,13 @@ gallery:
     alt: "Rock in UFO sticker in 80s comic style"
   - url: /assets/images/illustrations/rockafall/7 signal receiver.png
     image_path: /assets/images/illustrations/rockafall/7 signal receiver.png
-    alt: "Signal recieiver sticker in 80s comic style"
+    alt: "Signal receiver sticker in 80s comic style"
   - url: /assets/images/illustrations/rockafall/8 logo new new.png
     image_path: /assets/images/illustrations/rockafall/8 logo new new.png
     alt: "Rockafall logo sticker in 80s comic style"
 ---
 
-Eight sticker designs as merchandise for a SUTD Bands concert themed after an **incoming astroid** in **80s comic strip style**.
+Eight sticker designs as merchandise for a SUTD Bands concert themed around an **incoming asteroid** in **80s comic strip style**.
 
 {% include figure image_path="/assets/images/illustrations/rockafall/rockafall_stickers.jpg" alt="The printed Rockafall stickers" caption="" %}
 
