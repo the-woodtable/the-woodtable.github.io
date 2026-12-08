@@ -18,4 +18,26 @@
   })();
 </script>
 
+<!-- Standalone images (one image in its own figure, not in a gallery) that are square or portrait
+     get the "tall-single" class, which caps their height in main.scss -->
+<script>
+  (function () {
+    function mark(img) {
+      if (!img.naturalWidth) return;
+      if (img.naturalHeight >= img.naturalWidth) img.closest("figure").classList.add("tall-single");
+    }
+    document.querySelectorAll(".page__content figure").forEach(function (fig) {
+      if (fig.classList.contains("justified") || fig.closest(".captioned-gallery")) return;
+      var imgs = fig.querySelectorAll("img");
+      if (imgs.length !== 1) return;
+      var img = imgs[0];
+      if (img.complete) {
+        mark(img);
+      } else {
+        img.addEventListener("load", function () { mark(img); });
+      }
+    });
+  })();
+</script>
+
 <!-- end custom footer snippets -->
