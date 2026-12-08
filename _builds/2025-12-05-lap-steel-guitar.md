@@ -1,7 +1,7 @@
 ---
 title: "Lap Steel Guitar"
 excerpt: ""
-date: 2026-12-05 00:00:00 +0800
+date: 2025-12-05 00:00:00 +0800
 collection: builds
 header:
   teaser: "/assets/images/builds/lapsteel/1cover.jpg"
