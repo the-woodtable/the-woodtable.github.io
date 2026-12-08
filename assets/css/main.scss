@@ -261,3 +261,26 @@ pre.cookie {
   padding: 0;
   overflow-x: auto;
 }
+
+/* "More..." tile at the end of the home page grids */
+.image-grid__tile--more {
+  .image-grid__title {
+    opacity: 1;
+    top: 0;
+    padding: 1em;
+    font-size: 1.25em;
+    color: #494e52;
+    background: none;
+    text-shadow: none;
+  }
+
+  &:hover,
+  &:focus-visible {
+    background: #c4c4c4;
+  }
+}
+
+/* Footer contact links: show handles as written (theme uppercases them) */
+.page__footer-follow .social-icons a {
+  text-transform: none;
+}

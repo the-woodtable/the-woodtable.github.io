@@ -11,8 +11,8 @@ Hi, I'm Jenny.<br>I like to make things.
 
 ## [Builds](/builds/)
 
-{% include image-grid.html collection="builds" featured=true limit=6 %}
+{% include image-grid.html collection="builds" featured=true limit=6 more_url="/builds/" %}
 
 ## [Illustrations](/illustrations/)
 
-{% include image-grid.html collection="illustrations" featured=true limit=6 %}
+{% include image-grid.html collection="illustrations" featured=true limit=6 more_url="/illustrations/" %}
