@@ -1,12 +1,13 @@
 ---
 title: "Stone Lion Inspired Blender Sculpt"
 excerpt: ""
+featured: true
 date: 2026-02-02 00:00:00 +0800
 collection: builds
 header:
   teaser: "/assets/images/builds/stone_lions/1coversheep.jpg"
 tags:
-  - 3D Modelling
+  - Blender
 gallery1:
   - url: "/assets/images/builds/stone_lions/2.1sheep blender.jpg"
     image_path: "/assets/images/builds/stone_lions/2.1sheep blender.jpg"
@@ -25,7 +26,7 @@ gallery2:
 
 {% include figure image_path="/assets/images/builds/stone_lions/1coversheep.jpg" alt="Coversheep" caption="" %}
 
-My Chinese Zodiac is the goat, and my roommate's is the monkey. To assert ourselves as cool people, I made a stone-lion-esque statue for our door. Sculpted in Blender and finished with acrylic paint.
+My Chinese Zodiac is the goat, and my roommate's is the monkey. To assert ourselves as cool people, I made a stone lions esque statue for our door. Sculpted in blender and finished with acrylic paint.
 
 {% include gallery id="gallery1" layout="justified" class = "tall" caption="" %}
 

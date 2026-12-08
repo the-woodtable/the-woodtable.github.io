@@ -159,6 +159,9 @@ figure.justified {
   &.tall {
     --row-scale: 1.6;
   }
+  &.medium {
+    --row-scale: 1.4;
+  }
   justify-content: flex-start;
   gap: 0.5em;
 

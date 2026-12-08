@@ -1,13 +1,11 @@
 ---
 title: "Stickers Design for Rockafall Concert"
-featured: true
 date: 2025-09-23 00:00:00 +0800
 layout: single
+featured: true
 collection: illustrations
 tags:
-  - Merch Design
   - Illustration
-  - Visual Art
 gallery:
   - url: /assets/images/illustrations/rockafall/1 comet.png
     image_path: /assets/images/illustrations/rockafall/1 comet.png
@@ -33,13 +31,19 @@ gallery:
   - url: /assets/images/illustrations/rockafall/8 logo new new.png
     image_path: /assets/images/illustrations/rockafall/8 logo new new.png
     alt: "Rockafall logo sticker in 80s comic style"
+merch:
+  - url: /assets/images/illustrations/rockafall/rockafall_stickers.jpg
+    image_path: /assets/images/illustrations/rockafall/rockafall_stickers.jpg
+    alt: "The printed Rockafall stickers"
+  - url: /assets/images/illustrations/rockafall/rockafall_stuck.jpg
+    image_path: /assets/images/illustrations/rockafall/rockafall_stuck.jpg
+    alt: "Rockafall stickers stuck on a laptop"
 ---
 
 Eight sticker designs as merchandise for a SUTD Bands concert themed around an **incoming asteroid** in **80s comic strip style**.
 
-{% include figure image_path="/assets/images/illustrations/rockafall/rockafall_stickers.jpg" alt="The printed Rockafall stickers" caption="" %}
+{% include gallery id="merch" layout="justified" class="medium" caption="" %}
 
-{% include figure image_path="/assets/images/illustrations/rockafall/rockafall_stuck.jpg" alt="A Rockafall sticker stuck on" caption="" %}
 
 {% include gallery caption="" %}
 

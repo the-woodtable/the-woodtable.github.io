@@ -6,7 +6,7 @@ collection: builds
 header:
   teaser: "/assets/images/builds/ccc_treasure_hunt/Cover.jpg"
 tags:
-  - 3D Modelling
+  - Blender
 actual:
   - url: "/assets/images/builds/ccc_treasure_hunt/Cover.jpg"
     image_path: "/assets/images/builds/ccc_treasure_hunt/Cover.jpg"
