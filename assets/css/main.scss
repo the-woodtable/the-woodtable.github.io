@@ -284,3 +284,31 @@ pre.cookie {
 .page__footer-follow .social-icons a {
   text-transform: none;
 }
+
+/* About page: photo on the left, text wraps beside it; stacks on narrow screens */
+.about-photo {
+  float: left;
+  width: 40%;
+  max-width: 320px;
+  margin: 0.3em 1.5em 1em 0;
+  border-radius: 4px;
+
+  @media (max-width: 600px) {
+    float: none;
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto 1.5em;
+  }
+}
+
+/* About page contact list: icon + link per line, no bullets */
+.about-contact {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+
+  li {
+    margin-bottom: 0.3em;
+  }
+}
