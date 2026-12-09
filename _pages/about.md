@@ -20,7 +20,6 @@ If you’d like to chat about a project, collaborate, or just say hi, reach out 
   <li><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> <a href="mailto:jenny.y.zhuo@gmail.com">jenny.y.zhuo@gmail.com</a></li>
   <li><i class="fab fa-fw fa-linkedin" aria-hidden="true"></i> <a href="https://www.linkedin.com/in/jennyyueranzhuo/">/jennyyueranzhuo/</a></li>
   <li><i class="fab fa-fw fa-instagram" aria-hidden="true"></i> <a href="https://www.instagram.com/the_woodtable/">@the_woodtable</a></li>
-  <li><i class="fab fa-fw fa-youtube" aria-hidden="true"></i> <a href="https://www.youtube.com/@the_woodtable">@the_woodtable</a></li>
 </ul>
 
 </div>
